@@ -1,0 +1,11 @@
+{
+  "name": "NEXUS INTEL",
+  "description": "Autonomous Deep-Research & Market Intelligence Agent with live web investigation, multi-agent cross-verification, and consulting-grade executive reporting.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

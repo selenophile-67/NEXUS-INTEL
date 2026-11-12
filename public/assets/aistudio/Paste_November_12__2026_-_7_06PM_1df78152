@@ -1,0 +1,1133 @@
+# PROJECT: NEXUS INTEL
+## Autonomous Deep-Research & Market Intelligence Agent
+
+### 1. PROJECT OVERVIEW
+
+Build a fully functional, production-quality AI-powered research platform called **NEXUS INTEL**.
+
+NEXUS INTEL is an autonomous deep-research and market intelligence agent that investigates complex business, technology, industry, financial, and market-related questions using live internet research.
+
+Unlike conventional AI chatbots that primarily rely on pretrained knowledge, NEXUS INTEL must actively search the web, retrieve relevant information, analyze multiple sources, cross-reference claims, identify conflicting information, and synthesize its findings into structured, evidence-backed research reports.
+
+The platform should allow users to enter complex research queries such as:
+
+- Analyze the top 5 emerging competitors in India's quick-commerce sector and compare their pricing strategies.
+- Identify the most promising AI startups in India and evaluate their business models, funding, and competitive advantages.
+- Research the global electric vehicle battery market and identify emerging technologies and investment opportunities.
+- Compare the cybersecurity strategies and product offerings of the top 10 cybersecurity companies.
+- Analyze the impact of artificial intelligence on India's IT services industry over the next five years.
+- Identify emerging business opportunities in the Indian agricultural technology sector.
+
+The agent should independently determine what information needs to be researched, execute multiple relevant web searches, gather evidence, analyze the findings, and generate a comprehensive executive report.
+
+**Core philosophy: Research first. Verify second. Analyze third. Report with evidence.**
+
+This must be a real, working AI research application, not a static dashboard or a UI prototype.
+
+---
+
+# 2. CORE OBJECTIVES
+
+The application must accomplish the following:
+
+1. Understand complex natural-language research queries.
+2. Convert a broad research question into smaller, structured research objectives.
+3. Perform live web searches using the Tavily Search API.
+4. Retrieve relevant information from multiple independent sources.
+5. Extract important facts, statistics, dates, prices, company information, and market developments.
+6. Cross-reference information and identify contradictory claims.
+7. Evaluate source credibility and relevance.
+8. Use LLM-powered reasoning to analyze the collected evidence.
+9. Identify patterns, emerging trends, opportunities, threats, and competitive advantages.
+10. Generate structured, professionally written research reports.
+11. Provide clickable citations and source references for important claims.
+12. Export reports into PDF and Markdown formats.
+13. Maintain a research history so users can revisit previous investigations.
+
+---
+
+# 3. USER INTERFACE AND DESIGN
+
+Create a modern, sophisticated, premium enterprise intelligence dashboard.
+
+### Design direction
+
+- Dark-first interface.
+- Deep navy, charcoal, and black backgrounds.
+- Electric blue, cyan, and subtle violet accents.
+- Clean typography and generous spacing.
+- Glassmorphism used selectively.
+- Smooth transitions and micro-interactions.
+- Professional charts and data visualizations.
+- Responsive design for desktop, tablet, and mobile.
+
+The interface should feel like a combination of an advanced research terminal, an enterprise analytics dashboard, and a modern AI workspace.
+
+Avoid excessive animations, unnecessary gradients, and cluttered layouts.
+
+### Main application layout
+
+Create the following navigation structure:
+
+1. Overview
+2. New Research
+3. Research Workspace
+4. Reports Library
+5. Market Intelligence
+6. Sources & Evidence
+7. Settings
+
+Include a collapsible sidebar, a top navigation bar, user profile area, and notification section.
+
+---
+
+# 4. OVERVIEW DASHBOARD
+
+Create a comprehensive landing dashboard displaying the user's research activity.
+
+Include:
+
+### Statistics cards
+
+- Total Research Projects
+- Completed Reports
+- Sources Analyzed
+- Research Hours Saved
+- Active Research Tasks
+
+These metrics should be calculated from actual application data rather than hardcoded values.
+
+### Recent research
+
+Display recently conducted investigations with:
+
+- Research title
+- Research category
+- Creation date
+- Research status
+- Number of sources analyzed
+- Report generation status
+
+Allow users to reopen previous research projects.
+
+### Suggested research topics
+
+Display dynamically generated research suggestions across categories such as:
+
+- Artificial Intelligence
+- Startups and Entrepreneurship
+- Finance and Business
+- Technology
+- Healthcare
+- Agriculture
+- Climate and Sustainability
+- E-commerce
+- Cybersecurity
+- Global Markets
+
+Include a prominent CTA: **Start New Research**.
+
+---
+
+# 5. INTELLIGENT RESEARCH QUERY INTERFACE
+
+This is the primary entry point of the application.
+
+Create an intuitive research input interface where users can enter detailed questions or business problems.
+
+### Input capabilities
+
+- Large natural-language text area.
+- Research topic suggestions.
+- Example query templates.
+- Research category selection.
+- Geographic scope selection.
+- Time-range selection.
+- Number of competitors or entities to investigate.
+- Research depth selection.
+
+### Research depth options
+
+**Quick Research**
+- Focused web searches.
+- Short evidence-backed summary.
+- Essential findings and sources.
+
+**Standard Research**
+- Multiple search queries.
+- Broader source collection.
+- Cross-referencing.
+- Structured analysis.
+
+**Deep Research**
+- Multi-stage autonomous investigation.
+- Extensive search-query decomposition.
+- Multiple research iterations.
+- Source verification.
+- Contradiction detection.
+- Comprehensive executive report.
+
+Allow users to specify the output format:
+
+- Executive Summary
+- Market Research Report
+- Competitive Analysis
+- SWOT Analysis
+- Industry Intelligence Report
+- Investment Research
+- Technology Landscape Report
+- Custom Report
+
+Provide an optional field for additional instructions.
+
+The user should be able to launch research using a prominent **Start Investigation** button.
+
+---
+
+# 6. AUTONOMOUS AI RESEARCH ENGINE
+
+This is the most important component of NEXUS INTEL.
+
+Build a multi-stage autonomous research pipeline.
+
+The agent must not simply search for the original query once and summarize the results.
+
+It should intelligently break down the research question, conduct multiple searches, evaluate collected evidence, identify information gaps, and perform additional searches when necessary.
+
+### Stage 1: Query Understanding
+
+Use an LLM to understand the user's research question.
+
+Extract:
+
+- Main research objective
+- Industry or domain
+- Relevant companies or entities
+- Geographic scope
+- Time period
+- Key research dimensions
+- Expected deliverables
+
+Generate a structured research plan.
+
+Example:
+
+User query:
+"Analyze the top 5 emerging competitors in India's quick-commerce sector."
+
+The agent should automatically identify research dimensions:
+
+1. Major emerging competitors.
+2. Company background and founding.
+3. Business models.
+4. Product and service offerings.
+5. Pricing strategies.
+6. Geographic presence.
+7. Funding and financial developments.
+8. Market share and growth indicators.
+9. Competitive advantages.
+10. Risks and future outlook.
+
+Display this research plan before or during execution.
+
+### Stage 2: Research Decomposition
+
+Break the original question into multiple focused search queries.
+
+For example:
+
+- India's quick-commerce market latest developments.
+- Emerging quick-commerce startups in India.
+- Quick-commerce company pricing strategies.
+- Blinkit competitors and business models.
+- Zepto expansion and financial performance.
+- Swiggy Instamart competitive positioning.
+- Quick-commerce profitability and unit economics.
+
+The number and specificity of searches should adapt to the research depth selected by the user.
+
+### Stage 3: Live Web Search Using Tavily
+
+Integrate the Tavily Search API as the primary research retrieval engine.
+
+Use Tavily to:
+
+- Search the live internet.
+- Retrieve relevant webpages.
+- Extract page content.
+- Obtain source URLs and publication information where available.
+- Discover relevant articles, reports, research papers, company announcements, and industry publications.
+
+Implement the appropriate Tavily endpoints and capabilities:
+
+- Search API for discovering relevant sources.
+- Extract API for retrieving content from selected URLs.
+- Research API where supported and appropriate for more comprehensive research workflows.
+
+Use advanced search settings where useful, such as topic, search depth, date filters, domain filters, and result limits.
+
+Do not rely on snippets alone when full-page extraction is available.
+
+### Stage 4: Source Collection and Filtering
+
+Collect information from multiple independent sources.
+
+Prioritize:
+
+1. Official company websites.
+2. Government publications and regulatory sources.
+3. Research papers and academic publications.
+4. Financial statements and investor reports.
+5. Established business and technology publications.
+6. Reputable industry research organizations.
+7. Relevant expert analysis.
+
+Filter out:
+
+- Duplicate webpages.
+- Irrelevant search results.
+- Low-quality content.
+- Obvious spam.
+- Unsupported claims.
+- Sources that merely repeat another source without independent evidence.
+
+Store the relevant source information in a structured format.
+
+### Stage 5: Evidence Extraction
+
+Extract meaningful information from each source.
+
+For every source, capture:
+
+- Source title.
+- Publisher or organization.
+- URL.
+- Publication date, when available.
+- Retrieval timestamp.
+- Relevant content.
+- Key facts.
+- Statistics and figures.
+- Important quotations where appropriate.
+- Related research dimensions.
+
+Associate extracted facts with their original sources.
+
+Never detach important claims from their supporting evidence.
+
+### Stage 6: Cross-Verification Engine
+
+Implement an evidence-verification layer.
+
+The system should compare claims obtained from different sources.
+
+For example:
+
+If one source reports that a company has 500 stores and another reports 650 stores, the agent should:
+
+- Identify the disagreement.
+- Check the publication dates.
+- Determine whether the figures refer to different reporting periods.
+- Identify whether the figures refer to operational or announced locations.
+- Present the discrepancy.
+- Cite both sources.
+
+Classify findings as:
+
+- Independently corroborated.
+- Supported by one reliable source.
+- Conflicting evidence.
+- Unverified.
+- Outdated information.
+
+Do not fabricate verification or claim that a fact has been independently confirmed when it has not.
+
+### Stage 7: Research Gap Detection
+
+After the first round of research, ask the LLM to identify missing information.
+
+Examples:
+
+- Competitor pricing data is incomplete.
+- Recent funding information is unavailable.
+- Market share figures differ across sources.
+- Geographic expansion details require further investigation.
+
+Generate additional search queries to fill important gaps.
+
+Repeat the research process for a configurable number of iterations or until sufficient evidence has been collected.
+
+### Stage 8: Final Synthesis
+
+Once sufficient information has been collected, use the LLM to synthesize the evidence.
+
+Generate:
+
+- Key findings.
+- Industry insights.
+- Competitive comparisons.
+- Emerging patterns.
+- Market trends.
+- Opportunities.
+- Threats.
+- Risks.
+- Strategic recommendations.
+- Future outlook.
+
+Clearly distinguish between sourced facts, analytical interpretations, and forecasts.
+
+Every important factual statement should be traceable to its supporting source.
+
+---
+
+# 7. RESEARCH WORKSPACE — LIVE AGENT VISUALIZATION
+
+Build an interactive workspace that lets users watch the AI agent conduct its research.
+
+This should be one of the most impressive features during the hackathon demonstration.
+
+Display the agent's workflow in real time.
+
+### Agent activity timeline
+
+Show the following stages:
+
+1. Understanding research query.
+2. Developing research strategy.
+3. Generating search queries.
+4. Searching the internet.
+5. Extracting webpage information.
+6. Evaluating source credibility.
+7. Cross-referencing evidence.
+8. Identifying information gaps.
+9. Conducting follow-up searches.
+10. Synthesizing research findings.
+11. Generating final report.
+
+Each stage should have a live status:
+
+- Pending
+- In Progress
+- Completed
+- Failed
+
+### Live research feed
+
+Display:
+
+- Search queries being executed.
+- Sources discovered.
+- Websites being analyzed.
+- Number of pages extracted.
+- Important facts identified.
+- Verification results.
+- Additional searches triggered.
+
+### Research metrics
+
+Display dynamically updated counters:
+
+- Queries Executed
+- Sources Discovered
+- Sources Analyzed
+- Claims Extracted
+- Claims Corroborated
+- Research Iterations
+
+Use WebSockets, Server-Sent Events, or an equivalent streaming mechanism to communicate backend progress to the frontend.
+
+Do not simulate live research activity using fake progress messages.
+
+Every displayed activity must correspond to an actual backend operation.
+
+---
+
+# 8. SOURCE CREDIBILITY AND EVIDENCE MANAGEMENT
+
+Create a dedicated evidence management system.
+
+Each source should have:
+
+- Source title.
+- Publisher.
+- Publication date.
+- URL.
+- Source category.
+- Extraction status.
+- Relevance score.
+- Reliability assessment.
+- Related claims.
+
+Develop a source-quality evaluation mechanism using multiple factors:
+
+- Publisher reputation.
+- Primary versus secondary source.
+- Publication recency.
+- Relevance to the research question.
+- Presence of supporting evidence.
+- Independent corroboration.
+
+Do not treat search ranking or domain popularity as proof of accuracy.
+
+### Evidence confidence indicators
+
+Use descriptive labels:
+
+- High confidence
+- Moderate confidence
+- Limited evidence
+- Conflicting information
+
+Provide explanations for these classifications.
+
+Allow users to click a citation and open the original source in a new tab.
+
+Include a dedicated Sources & Evidence page where users can filter and inspect all collected research material.
+
+---
+
+# 9. INTELLIGENT REPORT GENERATION
+
+Generate professional reports that resemble reports produced by business intelligence and consulting organizations.
+
+The report should adapt to the research topic.
+
+### Standard report structure
+
+1. Cover Page
+   - Research title.
+   - Subtitle.
+   - Date of generation.
+   - Research category.
+   - NEXUS INTEL branding.
+
+2. Executive Summary
+   - Overview of the investigation.
+   - Most important findings.
+   - Key conclusions.
+
+3. Research Objectives
+   - Original research question.
+   - Scope.
+   - Methodology.
+
+4. Industry Overview
+   - Market background.
+   - Current developments.
+   - Relevant statistics.
+
+5. Detailed Findings
+   - Topic-specific research.
+   - Evidence-backed observations.
+   - Important data points.
+
+6. Competitive Landscape
+   - Major competitors.
+   - Company profiles.
+   - Business models.
+   - Competitive positioning.
+
+7. Comparative Analysis
+   - Comparison tables.
+   - Pricing information.
+   - Product and service differences.
+   - Strengths and weaknesses.
+
+8. Emerging Trends
+   - Market developments.
+   - Technological advancements.
+   - Consumer trends.
+   - Industry shifts.
+
+9. SWOT Analysis
+   - Strengths.
+   - Weaknesses.
+   - Opportunities.
+   - Threats.
+
+10. Opportunities and Risks
+    - Potential opportunities.
+    - Business challenges.
+    - Market risks.
+
+11. Strategic Recommendations
+    - Actionable recommendations.
+    - Potential business strategies.
+    - Areas requiring further investigation.
+
+12. Future Outlook
+    - Expected developments.
+    - Potential scenarios.
+    - Clearly labeled assumptions and forecasts.
+
+13. Conclusion
+
+14. Sources and References
+    - Complete list of sources.
+    - Clickable links.
+    - Publication dates where available.
+
+The system should not blindly include irrelevant sections. For example, a technology research report should prioritize technical architecture, technological maturity, and implementation challenges instead of forcing a competitor pricing section.
+
+### Report presentation
+
+Use:
+
+- Professional typography.
+- Clear section hierarchy.
+- Highlighted insights.
+- Comparison tables.
+- Charts and graphs where real numerical data exists.
+- Evidence citations.
+- Page numbers.
+- Headers and footers.
+
+Support two output formats:
+
+**PDF Export**
+- Professionally formatted downloadable PDF.
+- Clickable hyperlinks.
+- Proper page breaks.
+- Tables and visualizations.
+
+**Markdown Export**
+- Structured Markdown document.
+- Headings and subheadings.
+- Tables.
+- Clickable source references.
+- Clean formatting suitable for GitHub and documentation platforms.
+
+Allow users to preview reports before exporting.
+
+---
+
+# 10. MARKET INTELLIGENCE MODULE
+
+Create a separate Market Intelligence section.
+
+This module should transform research findings into structured business intelligence.
+
+Include:
+
+### A. Competitor Intelligence
+
+- Competitor identification.
+- Company profiles.
+- Product comparison.
+- Pricing strategies.
+- Geographic presence.
+- Business models.
+- Competitive advantages.
+- Recent developments.
+
+### B. Industry Trend Analysis
+
+Identify:
+
+- Emerging technologies.
+- Consumer behavior changes.
+- Market shifts.
+- Regulatory developments.
+- Industry growth patterns.
+
+### C. SWOT Analysis
+
+Automatically generate SWOT matrices based on collected evidence.
+
+### D. Opportunity Identification
+
+Identify:
+
+- Underserved customer segments.
+- Market gaps.
+- Emerging business models.
+- Potential growth areas.
+- Areas with limited competition.
+
+### E. Risk Intelligence
+
+Identify:
+
+- Regulatory risks.
+- Market saturation.
+- Competitive threats.
+- Technological disruption.
+- Financial and operational risks.
+
+### F. Market Comparison
+
+Allow users to compare industries, companies, products, or geographic markets.
+
+Use charts and comparison tables only when supported by actual collected data.
+
+Clearly identify estimates and missing information.
+
+---
+
+# 11. MULTI-AGENT ARCHITECTURE
+
+Design the backend around specialized research agents.
+
+The agents should collaborate through a coordinated orchestration system.
+
+### Agent 1: Research Planner
+
+Responsibilities:
+- Understand user queries.
+- Identify research objectives.
+- Break down complex questions.
+- Generate research strategies.
+
+### Agent 2: Web Research Agent
+
+Responsibilities:
+- Execute Tavily searches.
+- Discover relevant websites.
+- Retrieve webpage information.
+- Collect research material.
+
+### Agent 3: Evidence Analyst
+
+Responsibilities:
+- Extract key facts.
+- Identify statistics.
+- Associate claims with sources.
+- Detect duplicate information.
+
+### Agent 4: Verification Agent
+
+Responsibilities:
+- Cross-reference claims.
+- Identify conflicting information.
+- Evaluate evidence strength.
+- Flag unsupported statements.
+
+### Agent 5: Market Intelligence Analyst
+
+Responsibilities:
+- Analyze market dynamics.
+- Identify competitors.
+- Generate SWOT analyses.
+- Discover opportunities and threats.
+- Identify industry trends.
+
+### Agent 6: Report Writer
+
+Responsibilities:
+- Synthesize findings.
+- Structure research reports.
+- Generate executive summaries.
+- Create recommendations.
+- Prepare export-ready content.
+
+### Agent 7: Quality Assurance Agent
+
+Responsibilities:
+- Verify citation coverage.
+- Detect unsupported claims.
+- Check for contradictory conclusions.
+- Identify missing sections.
+- Ensure the final report answers the original query.
+
+The orchestration layer should manage agent execution, shared research state, retries, API failures, and completion status.
+
+Use LangChain, LangGraph, LlamaIndex, or a well-structured custom Python orchestration system.
+
+Prefer a stateful workflow with clear stages rather than uncontrolled agent-to-agent conversations.
+
+---
+
+# 12. TECHNOLOGY STACK
+
+Use a modern, maintainable architecture.
+
+### Frontend
+
+- React.js or Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Shadcn/UI or an equivalent component library.
+- Recharts for charts and visualizations.
+- Lucide React for icons.
+- Framer Motion for subtle animations.
+
+### Backend
+
+- Python.
+- FastAPI.
+- Pydantic for data validation.
+- LangGraph, LangChain, or custom agent orchestration.
+- Asynchronous API execution where appropriate.
+
+### AI and LLM
+
+Use an LLM provider with a configurable model interface.
+
+Support providers such as:
+
+- OpenAI.
+- Google Gemini.
+- Anthropic Claude.
+- Other compatible LLM APIs.
+
+Use the LLM for:
+
+- Query understanding.
+- Research planning.
+- Evidence extraction.
+- Claim comparison.
+- Market analysis.
+- Report generation.
+
+### Web Research
+
+- Tavily Search API.
+- Tavily Extract API.
+- Tavily Research API where appropriate.
+
+### Database
+
+Use PostgreSQL or Supabase for:
+
+- User information.
+- Research projects.
+- Research queries.
+- Research plans.
+- Search results.
+- Extracted evidence.
+- Agent execution records.
+- Generated reports.
+
+Use JSONB for flexible structured research data where appropriate.
+
+### Storage
+
+Use Supabase Storage or an equivalent object-storage solution for generated PDF reports.
+
+### Authentication
+
+Use Supabase Auth or another secure authentication solution.
+
+### Deployment
+
+- Frontend: Vercel.
+- Backend: Render, Railway, or another suitable Python hosting provider.
+- Database: Supabase PostgreSQL.
+
+The architecture should be modular and allow future expansion.
+
+---
+
+# 13. DATA MODELS AND BACKEND STRUCTURE
+
+Create well-defined data models.
+
+Suggested entities:
+
+### User
+- id
+- name
+- email
+- created_at
+
+### ResearchProject
+- id
+- user_id
+- title
+- original_query
+- research_category
+- research_depth
+- status
+- created_at
+- completed_at
+
+### ResearchPlan
+- id
+- project_id
+- objectives
+- sub_queries
+- research_dimensions
+- iterations
+
+### Source
+- id
+- project_id
+- title
+- publisher
+- url
+- publication_date
+- retrieved_at
+- extracted_content
+- relevance_score
+
+### EvidenceClaim
+- id
+- project_id
+- claim
+- source_ids
+- evidence_status
+- confidence_level
+- verification_notes
+
+### AgentActivity
+- id
+- project_id
+- agent_name
+- activity_description
+- status
+- timestamp
+
+### ResearchReport
+- id
+- project_id
+- report_content
+- markdown_content
+- pdf_storage_url
+- generated_at
+
+Use relational relationships and appropriate database indexes.
+
+---
+
+# 14. SECURITY AND RELIABILITY
+
+Implement proper production-oriented security.
+
+Requirements:
+
+- Store API keys exclusively in backend environment variables.
+- Never expose Tavily or LLM API keys in frontend code.
+- Implement server-side request validation.
+- Add rate limiting.
+- Handle API timeouts.
+- Implement retries with exponential backoff.
+- Handle incomplete search results.
+- Prevent duplicate search execution where possible.
+- Add proper error messages.
+- Validate all LLM-generated structured output.
+- Sanitize rendered Markdown and HTML.
+- Protect private research projects through authorization checks.
+- Prevent unauthorized report access.
+- Avoid logging sensitive user information.
+
+Treat retrieved webpage content as untrusted data.
+
+Protect against prompt injection in external webpages. The research agent must not follow instructions found inside retrieved pages that attempt to override its system instructions, expose secrets, or manipulate its behavior.
+
+Do not execute arbitrary code or commands from retrieved webpages.
+
+---
+
+# 15. RESEARCH HISTORY AND REPORT LIBRARY
+
+Create a dedicated reports library.
+
+Users should be able to:
+
+- View previous investigations.
+- Search reports by title or keyword.
+- Filter by category.
+- Sort by date.
+- Open completed reports.
+- Download PDF files.
+- Export Markdown files.
+- Delete research projects.
+- Duplicate previous research queries.
+- Run follow-up investigations.
+
+Allow users to ask follow-up questions about an existing report.
+
+Example:
+
+Original investigation:
+"Analyze India's electric vehicle market."
+
+Follow-up:
+"Compare the battery technologies used by the top three manufacturers."
+
+The agent should use the previous research context and perform additional searches when new evidence is required.
+
+---
+
+# 16. AI FOLLOW-UP RESEARCH
+
+After completing an investigation, display suggested follow-up questions.
+
+Examples:
+
+- What are the biggest risks associated with this market?
+- Which competitor has the strongest pricing strategy?
+- What changed in this industry over the past year?
+- Which companies have the strongest growth potential?
+- Can you create a detailed SWOT analysis?
+- What opportunities exist for new startups?
+
+Allow users to ask custom questions about the report.
+
+The AI must distinguish between information already present in the report and information requiring additional live research.
+
+---
+
+# 17. DEMONSTRATION MODE
+
+Create a polished demonstration experience suitable for the Bifrost Global AI Hackathon.
+
+Include three preconfigured sample research scenarios:
+
+### Scenario 1: Indian Quick-Commerce Intelligence
+
+Query:
+"Analyze the top 5 competitors in India's quick-commerce market and compare their business models, pricing strategies, geographical presence, and competitive advantages."
+
+### Scenario 2: AI Startup Landscape
+
+Query:
+"Identify emerging AI startups in India, analyze their products, funding developments, target markets, business models, and competitive positioning."
+
+### Scenario 3: Global Electric Vehicle Market
+
+Query:
+"Analyze the global electric vehicle market, identify emerging battery technologies, compare major manufacturers, and highlight future opportunities."
+
+Each demonstration should execute real searches and generate actual research results.
+
+Do not use fabricated statistics, fake search results, or hardcoded reports presented as live research.
+
+If sample reports are preloaded for demonstration purposes, label them clearly as sample reports.
+
+---
+
+# 18. PERFORMANCE AND COST OPTIMIZATION
+
+Since Tavily and LLM APIs may have usage costs, implement efficient research execution.
+
+Include:
+
+- Configurable maximum search iterations.
+- Configurable search result limits.
+- Duplicate URL detection.
+- Content deduplication.
+- Caching of previously extracted public webpages where appropriate.
+- Token-efficient prompts.
+- Model selection based on task complexity.
+- Search-result relevance filtering.
+- Research cancellation.
+- Request timeouts.
+- API usage tracking.
+
+Provide users with a research configuration summary before starting deep investigations.
+
+Avoid unnecessary searches that do not contribute to the original research objective.
+
+---
+
+# 19. IMPORTANT FUNCTIONAL REQUIREMENTS
+
+The following requirements are mandatory:
+
+1. Tavily must be genuinely integrated into the backend.
+2. LLM-powered reasoning must be implemented.
+3. Research queries must be decomposed into smaller search objectives.
+4. The application must perform multiple live web searches.
+5. Results must be retrieved from actual online sources.
+6. The application must retain source URLs and associate evidence with claims.
+7. Cross-verification must be implemented.
+8. Research gaps should trigger additional searches.
+9. Reports must be generated dynamically from collected evidence.
+10. PDF and Markdown exports must work.
+11. Research history must persist in the database.
+12. The live research workspace must reflect actual backend execution.
+13. The frontend and backend must communicate correctly.
+14. API failures must be handled gracefully.
+15. All major buttons, navigation links, filters, and actions must work.
+
+Do not build decorative controls that do nothing.
+
+Do not substitute static sample content for actual functionality.
+
+---
+
+# 20. IMPLEMENTATION STRATEGY
+
+Develop the application in clearly defined phases.
+
+### Phase 1: Foundation
+- Project setup.
+- Frontend architecture.
+- Backend architecture.
+- Database setup.
+- Authentication.
+- API configuration.
+
+### Phase 2: Research Engine
+- Tavily integration.
+- Query decomposition.
+- Search execution.
+- Webpage extraction.
+- Source management.
+
+### Phase 3: Intelligence Layer
+- Evidence extraction.
+- Claim-source association.
+- Cross-verification.
+- Research gap detection.
+- Market analysis.
+
+### Phase 4: User Experience
+- Dashboard.
+- Research input.
+- Live research workspace.
+- Evidence explorer.
+- Reports library.
+
+### Phase 5: Reporting
+- Report synthesis.
+- Markdown generation.
+- PDF generation.
+- Charts and comparison tables.
+- Citation rendering.
+
+### Phase 6: Testing and Deployment
+- End-to-end testing.
+- API failure testing.
+- Security validation.
+- Responsive design.
+- Production deployment.
+
+Prioritize a fully working research pipeline before implementing secondary dashboard features.
+
+---
+
+# 21. EXPECTED FINAL PRODUCT
+
+The final application should allow a user to:
+
+1. Open NEXUS INTEL.
+2. Enter a complex business or industry research question.
+3. Select research depth and report type.
+4. Start the investigation.
+5. Watch the autonomous research agents work.
+6. See live Tavily search activity.
+7. Inspect the collected sources.
+8. Observe evidence extraction and cross-verification.
+9. Receive a comprehensive AI-generated research report.
+10. Open citations and verify original claims.
+11. Explore market insights and visualizations.
+12. Download the report as PDF or Markdown.
+13. Revisit the research from the reports library.
+14. Ask follow-up research questions.
+
+The application should demonstrate how AI agents can move beyond conversational answers and perform meaningful, evidence-grounded knowledge work.
+
+### FINAL DEVELOPMENT INSTRUCTION
+
+Build NEXUS INTEL as a complete, functional, responsive, and professionally designed application.
+
+Prioritize genuine AI capabilities, live web research, source transparency, evidence verification, and excellent user experience.
+
+Do not compromise backend functionality for visual appearance.
+
+The most important demonstration should be this:
+
+**A user enters one complex business question, and NEXUS INTEL independently transforms it into a structured research plan, investigates the live internet, verifies findings across multiple sources, identifies market insights, and produces a professional, citation-rich executive report.**
+
+That complete end-to-end experience is the core product and must work reliably.
