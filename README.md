@@ -3,9 +3,9 @@
 
 **Turning complex business questions into evidence-backed intelligence.**
 
-NEXUS INTEL is an AI-powered autonomous research and market intelligence platform that transforms complex business queries into comprehensive, structured, and citation-rich research reports.
+NEXUS INTEL is an AI-powered autonomous research and market intelligence platform that transforms complex business queries into comprehensive, structured and citation-rich research reports.
 
-Powered by **Tavily Search API and Large Language Models (LLMs)**, NEXUS INTEL goes beyond conventional AI chatbots by performing live web research, analyzing multiple sources, cross-verifying information, identifying market trends, and generating actionable business insights.
+Powered by **Tavily Search API and Large Language Models (LLMs)**, NEXUS INTEL goes beyond conventional AI chatbots by performing live web research, analyzing multiple sources, cross-verifying information, identifying market trends and generating actionable business insights.
 
 Developed as a project for the **Bifrost Global AI Hackathon**.
 
@@ -13,11 +13,11 @@ Developed as a project for the **Bifrost Global AI Hackathon**.
 
 ## 🌐 Project Overview
 
-In today's information-driven world, businesses and researchers need to analyze enormous amounts of online information to make informed decisions. However, manually researching competitors, evaluating market trends, comparing business strategies, and verifying information across multiple sources is time-consuming and inefficient.
+In today's information-driven world, businesses and researchers need to analyze enormous amounts of online information to make informed decisions. However, manually researching competitors, evaluating market trends, comparing business strategies and verifying information across multiple sources is time-consuming and inefficient.
 
 NEXUS INTEL addresses this challenge through an autonomous AI research engine.
 
-Users simply enter a complex research question, and the platform independently:
+Users simply enter a complex research question and the platform independently:
 
 1. Understands the research objective.
 2. Breaks the query into smaller research questions.
@@ -43,13 +43,13 @@ Users simply enter a complex research question, and the platform independently:
 
 ### 🌍 2. Real-Time Web Research
 - Integrates the Tavily Search API for live internet research.
-- Discovers relevant articles, reports, company announcements, and research publications.
+- Discovers relevant articles, reports, company announcements and research publications.
 - Extracts useful information from webpages.
 - Collects source URLs and publication information.
 - Prioritizes relevant and credible sources.
 
 ### 🔎 3. Evidence Extraction & Cross-Verification
-- Extracts important facts, statistics, and business information.
+- Extracts important facts, statistics and business information.
 - Associates individual claims with their supporting sources.
 - Identifies conflicting information across sources.
 - Detects outdated or insufficient evidence.
@@ -72,7 +72,7 @@ Specialized AI agents collaborate to perform different research tasks:
 | Web Research Agent | Performs live searches and retrieves information |
 | Evidence Analyst | Extracts important facts and claims |
 | Verification Agent | Cross-checks information and detects contradictions |
-| Market Intelligence Analyst | Analyzes competitors, markets, and trends |
+| Market Intelligence Analyst | Analyzes competitors, markets and trends |
 | Report Writer | Generates structured research reports |
 | Quality Assurance Agent | Checks report completeness and citation coverage |
 
@@ -139,13 +139,13 @@ flowchart TD
 
 **Step 4 — Extraction:** The system retrieves and extracts useful content from selected sources.
 
-**Step 5 — Verification:** The verification agent compares claims, identifies discrepancies, and evaluates supporting evidence.
+**Step 5 — Verification:** The verification agent compares claims, identifies discrepancies and evaluates supporting evidence.
 
-**Step 6 — Analysis:** The market intelligence agent identifies trends, opportunities, competitors, risks, and strategic insights.
+**Step 6 — Analysis:** The market intelligence agent identifies trends, opportunities, competitors, risks and strategic insights.
 
 **Step 7 — Reporting:** The report writer synthesizes the findings into a structured, citation-rich executive report.
 
-**Step 8 — Export:** Users can preview, download, and revisit their research reports.
+**Step 8 — Export:** Users can preview, download and revisit their research reports.
 
 ---
 
@@ -214,19 +214,19 @@ NEXUS INTEL is designed to investigate a wide range of business and industry que
 
 **1. Quick-Commerce Market Analysis**
 
-> Analyze the top 5 emerging competitors in India's quick-commerce sector. Compare their pricing strategies, business models, geographical presence, funding, and competitive advantages.
+> Analyze the top 5 emerging competitors in India's quick-commerce sector. Compare their pricing strategies, business models, geographical presence, funding and competitive advantages.
 
 **2. AI Startup Intelligence**
 
-> Identify emerging AI startups in India and evaluate their products, funding developments, business models, target markets, and growth opportunities.
+> Identify emerging AI startups in India and evaluate their products, funding developments, business models, target markets and growth opportunities.
 
 **3. Electric Vehicle Industry**
 
-> Analyze the global electric vehicle market, compare major manufacturers, investigate emerging battery technologies, and identify future business opportunities.
+> Analyze the global electric vehicle market, compare major manufacturers, investigate emerging battery technologies and identify future business opportunities.
 
 **4. Cybersecurity Landscape**
 
-> Compare leading cybersecurity companies based on their products, technologies, market positioning, and competitive advantages.
+> Compare leading cybersecurity companies based on their products, technologies, market positioning and competitive advantages.
 
 **5. Agricultural Technology**
 
@@ -365,7 +365,7 @@ ENVIRONMENT=development
 
 Add only the environment variables required by your chosen implementation.
 
-**Important:** Never commit API keys, database credentials, or other secrets to GitHub.
+**Important:** Never commit API keys, database credentials or other secrets to GitHub.
 
 ### 4. Start the Backend
 
@@ -434,7 +434,7 @@ NEXUS INTEL emphasizes responsible and reliable AI research.
 - API errors and failed searches are handled gracefully.
 - User research data is protected through appropriate authorization checks.
 
-The platform aims to distinguish between verified facts, analytical interpretations, and predictions.
+The platform aims to distinguish between verified facts, analytical interpretations and predictions.
 
 ---
 
@@ -479,9 +479,9 @@ The project has significant potential for further development.
 
 ## 🎯 Project Goals
 
-NEXUS INTEL aims to demonstrate how autonomous AI agents can transform complex research workflows into efficient, transparent, and evidence-driven processes.
+NEXUS INTEL aims to demonstrate how autonomous AI agents can transform complex research workflows into efficient, transparent and evidence-driven processes.
 
-By combining live web retrieval, LLM-powered reasoning, multi-agent orchestration, and intelligent report generation, the project explores a practical application of agentic AI in business intelligence.
+By combining live web retrieval, LLM-powered reasoning, multi-agent orchestration and intelligent report generation, the project explores a practical application of agentic AI in business intelligence.
 
 ### Built for the Bifrost Global AI Hackathon
 
