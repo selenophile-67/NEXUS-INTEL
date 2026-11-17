@@ -495,9 +495,10 @@ By combining live web retrieval, LLM-powered reasoning, multi-agent orchestratio
 
 Developed as part of the Bifrost Global AI Hackathon.
 
-Add your team members and GitHub profiles here:
+Team members and their respective GitHub profiles are here:
 
-- **[Your Name](https://github.com/YOUR-GITHUB-USERNAME)** — Project Development
+- **[Oishee Biswas](https://github.com/selenophile-67)** — Project Development
+- **[Sneha Ghosh](https://github.com/endymion-div)** — Project Development
 
 ---
 
