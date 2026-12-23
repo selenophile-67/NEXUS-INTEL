@@ -493,7 +493,7 @@ By combining live web retrieval, LLM-powered reasoning, multi-agent orchestratio
 
 ## 👥 Contributors
 
-Developed as part of the Bifrost Global AI Hackathon.
+Developed as part of the Bifrost Global AI Hackathon 2026.
 
 Team members and their respective GitHub profiles are here:
 
