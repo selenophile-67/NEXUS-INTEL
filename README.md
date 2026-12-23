@@ -497,8 +497,8 @@ Developed as part of the Bifrost Global AI Hackathon.
 
 Team members and their respective GitHub profiles are here:
 
-- **[Oishee Biswas](https://github.com/selenophile-67)** — Project Development
-- **[Sneha Ghosh](https://github.com/endymion-div)** — Project Development
+- **[Oishee Biswas](https://github.com/selenophile-67)** — Frontend
+- **[Sneha Ghosh](https://github.com/endymion-div)** — Backend
 
 ---
 
